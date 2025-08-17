@@ -44,6 +44,9 @@ The calculator is fully responsive and works on:
 🤝 Contributing
 Pull requests are welcome! For major changes, please open an issue first to discuss what you’d like to change.
 
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/umarazlan/Calculator-using-html-css-javascript.git
 
 📜 License
 This project is open-source and available under the MIT License
