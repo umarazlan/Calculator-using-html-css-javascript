@@ -1,0 +1,82 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family: 'Roboto Mono',monospace;
+}
+body{
+    height: 100vh;
+    background: linear-gradient(to bottom,#f5b427 50%, 
+    #2b0a4f 50%);
+}
+.calculator{
+    width: 400px;
+    background-color:#785422 ;
+    padding: 50px 30px;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    top: 50%;
+    left: 50%;
+    border-radius: 8px;
+    box-shadow: 0 20px 50px rgba(0,5,24,0.4);
+}
+.display{
+    width: 100%;
+}
+.dispaly input{
+    width: 100%;
+    padding: 15px 10px;
+    text-align: right;
+    border: none;
+    background-color: transparent;
+    color: #fff;
+    font-size: 35px;
+
+}
+.dispaly input::placeholder{
+    color: #9490ac;
+}
+.buttons{
+display: grid;
+grid-template-columns: repeat(4,1fr);
+grid-gap: 20px;
+margin-top: 40px;
+}
+.buttons input[type="button"]{
+    font-size: 20px;
+    padding: 17px;
+    border: none;
+    background-color: transparent;
+    color: #fff;
+
+}
+.buttons input[type="button"]:hover{
+    box-shadow: 0 8px 25px #9490ac;
+}
+input[type="button"]#equal{
+    grid-row: span 2;
+    background-color: #f5b427;
+}
+input[type="button"][value="0"]{
+    grid-column: span 2;
+}
+/* ✅ Responsive adjustments for smaller screens */
+@media (max-width: 500px) {
+  .calculator {
+    padding: 30px 20px;
+  }
+
+  .dispaly input {
+    font-size: 26px;
+    padding: 12px 8px;
+  }
+
+  .buttons {
+    gap: 10px;
+  }
+
+  .buttons input[type="button"] {
+    font-size: 18px;
+    padding: 14px;
+  }
+}
